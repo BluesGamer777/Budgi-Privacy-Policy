@@ -18,79 +18,152 @@
     </header>
     <article class="card">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: July 18, 2026</p>
-      <h2>1. Introduction</h2>
+      <p class="meta">Last updated: December 3, 2026</p>
+      <p><strong>In short: Budgi doesn’t collect your data.</strong> There is no Budgi server, no
+        analytics, no advertising and no third-party tracking. Your budget is stored on your devices
+        and, if you use iCloud, in your own iCloud account. We can’t see or access it.</p>
+      <h2>1. Who we are</h2>
       <p>
-        This Privacy Policy describes how Budgi (“we”, “us”, or “the app”) handles information when you
-        use the Budgi iOS application. Budgi is designed to keep your financial data under your control:
-        budgeting data lives on your device, with optional Apple services you choose to enable.
+        Budgi is published by Cobalu, operated by Jordan W. (“we”, “us”). This Privacy Policy describes
+        how the Budgi app (“the app”) on iPhone, iPad and Mac handles information. Budgi is designed to
+        keep your financial data under your control: budgeting data lives on your device, with optional
+        Apple services you choose to turn on.
       </p>
-      <h2>2. Information Budgi stores</h2>
+      <p>
+        You can reach us about privacy at
+        <a href="mailto:site.copilot12@icloud.com">site.copilot12@icloud.com</a>.
+      </p>
+      <h2>2. Information Budgi stores on your device</h2>
       <p>Depending on how you use the app, Budgi may store:</p>
       <ul>
-        <li>Budget categories, spending limits, expenses, income, notes, merchants, and related ledger data</li>
-        <li>Optional receipt images you attach to expenses</li>
+        <li>Budget categories, spending limits, expenses, income, notes, merchants, tags and related ledger data</li>
+        <li>Optional receipt images you capture with the camera document scanner, and the text read from them</li>
         <li>Optional grocery stores, items, and price entries in the Prices feature</li>
         <li>Optional recurring transaction templates</li>
-        <li>App preferences such as appearance, accent color, and notification settings</li>
-        <li>On-device Ask Budgi chat history (stored with file protection on your device)</li>
+        <li>App preferences such as appearance, your Budgi bird, and notification settings</li>
+        <li>Ask Budgi chat history (stored with file protection on your device)</li>
+        <li>Simple usage counters, such as how many free Ask Budgi questions or receipt scans you have
+          used, which Budgi needs to apply free-tier limits. These counters stay on your device and are
+          never sent to us or anyone else.</li>
       </ul>
       <p>
-        This information is stored locally using Apple’s SwiftData / on-device storage. We do not operate
-        a Budgi backend that collects your budget contents for advertising or resale.
+        This information is stored on your device using Apple’s on-device storage. We do not operate a
+        Budgi server, and nothing you enter is sent to us.
       </p>
-      <h2>3. Optional Apple services</h2>
-      <p>If you enable them, Budgi may use the following Apple-provided services:</p>
+      <h2>3. Processing that happens on your device</h2>
       <ul>
-        <li><strong>iCloud / CloudKit</strong> — to sync your Budgi data across your devices and to support optional budget sharing with people you invite</li>
-        <li><strong>Sign in with Apple</strong> — to identify your account for sync and sharing features; we store the Apple user identifier and display name you provide in the Keychain / app storage</li>
-        <li><strong>StoreKit</strong> — to process Budgi Plus subscriptions; purchase status is managed by Apple</li>
-        <li><strong>FinanceKit</strong> (where available) — only if you choose to import transactions from Apple’s finance APIs</li>
-        <li><strong>Camera / Photos</strong> — only if you choose to capture or attach receipt images</li>
-        <li><strong>Notifications</strong> — optional budget alert notifications you allow</li>
-        <li><strong>On-device Apple Intelligence / Foundation Models</strong> — Ask Budgi runs privately on supported devices; prompts and answers are not sent to a Budgi server</li>
+        <li><strong>Receipt scanning</strong>: text is read from receipt images on your device. Budgi does not access your Photos library.</li>
+        <li><strong>Ask Budgi</strong>: questions and answers are processed entirely on your device with Apple Intelligence. Your questions, transactions, totals and ledger are never sent to us, to Apple or to any cloud service.</li>
+        <li><strong>Forecasts and insights</strong>: calculated on your device and not sent anywhere.</li>
+        <li><strong>Apple Wallet import</strong> (FinanceKit, where available): only if you turn it on. Transactions you allow are read on your device and added to your ledger after you review them.</li>
+      </ul>
+      <h2>4. Optional Apple services</h2>
+      <p>If you turn them on, Budgi may use the following Apple-provided services:</p>
+      <ul>
+        <li><strong>iCloud / CloudKit</strong>: to sync your Budgi data across your devices (your private iCloud database) and to support optional budget sharing with people you invite (a shared zone in your iCloud)</li>
+        <li><strong>Sign in with Apple</strong>: to show your name to household members when you share a budget. The Apple user identifier and display name are kept on your device and in your iCloud, not on a Budgi server</li>
+        <li><strong>StoreKit</strong>: to process Budgi Plus subscriptions. Apple handles payment, and we never receive your payment details</li>
+        <li><strong>Camera</strong>: only when you scan a receipt</li>
+        <li><strong>Location</strong> (when allowed): only while you look for a nearby grocery store in Prices. The search goes through Apple Maps, and Budgi doesn’t store your location</li>
+        <li><strong>Apple Maps suggestions</strong>: when you type a place for a transaction, the text you type is sent to Apple Maps to suggest addresses</li>
+        <li><strong>Face ID / Touch ID / Optic ID</strong>: only if you turn on the app lock. Budgi receives only whether unlocking succeeded</li>
+        <li><strong>Notifications, widgets, Siri, Shortcuts and Spotlight</strong>: optional. With the app lock’s “hide amounts” setting on, amounts are left out of widgets, notifications, Spotlight and Siri suggestions</li>
       </ul>
       <p>
-        Apple’s handling of data for these system services is governed by Apple’s privacy policies and
-        your device settings.
+        Apple’s handling of data for these system services is governed by
+        <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> and your device settings.
       </p>
-      <h2>4. Sharing with others</h2>
+      <h2>5. Sharing with others</h2>
       <p>
-        If you create or join a shared budget, the data in that shared group is visible to participants
-        you invite (or who invited you) through CloudKit sharing. Receipt images and transaction details
-        in a shared group may be visible to those participants. You control invitations and can stop
-        sharing from Settings where available.
+        If you create or join a shared household budget, participants can see the shared household’s
+        categories, expenses, income (including notes) and balances through CloudKit sharing, along with
+        each member’s display name. Receipt images, Prices / grocery data and recurring templates are
+        included only when the household owner turns on those share options in Settings. Ask Budgi chat
+        history always stays on each person’s device.
       </p>
-      <h2>5. Analytics, advertising, and selling data</h2>
       <p>
-        Budgi does not sell your personal information. The app is not designed around third-party
-        advertising trackers. We do not use your budget contents to build advertising profiles.
+        You control invitations and can stop sharing from Settings. If you are a member and leave or
+        delete your data, you are removed from the household, but entries you added stay in the owner’s
+        shared budget. If you are the owner and delete your data, the shared budget is removed for
+        everyone. Copies that other members have already exported are outside Budgi’s control.
       </p>
-      <h2>6. Data retention and deletion</h2>
+      <h2>6. Analytics, advertising, and selling data</h2>
       <p>
-        Local data remains on your device until you delete it in-app or delete the app. iCloud-synced
-        data is retained according to your Apple ID / iCloud settings. You can sign out of Sign in with
-        Apple features in Settings, manage subscriptions in your Apple ID subscription settings, and
-        delete the app to remove local storage.
+        Budgi contains no analytics, advertising or tracking code, and does not track you across other
+        apps or websites. We do not sell or share your personal information, as those terms are defined
+        under the California Consumer Privacy Act (CCPA) and similar laws. Apple may give developers
+        aggregated App Store sales data and, if you allow it in your device’s Analytics settings, crash
+        reports. Apple governs that information.
       </p>
-      <h2>7. Children’s privacy</h2>
+      <h2>7. Security</h2>
       <p>
-        Budgi is not directed to children under 13, and we do not knowingly collect personal information
-        from children under 13.
+        Your budget is stored with iOS data protection. So that iCloud sync can run in the background,
+        the main store can be read after you first unlock your device following a restart. Backups you
+        export are fully protected while the device is locked. An optional app lock asks for Face ID,
+        Touch ID, Optic ID or your passcode before showing the app.
       </p>
-      <h2>8. International users</h2>
       <p>
-        Because Budgi relies on Apple platforms, your data may be processed in locations where Apple
-        operates infrastructure according to your Apple ID region and device configuration.
+        Data synced through iCloud is encrypted by Apple in transit and at rest. With standard iCloud
+        data protection, Apple holds the encryption keys. If you turn on Advanced Data Protection for
+        iCloud, Budgi’s iCloud data is end-to-end encrypted. In either case, we have no access to it.
       </p>
-      <h2>9. Changes to this policy</h2>
       <p>
-        We may update this Privacy Policy from time to time. The “Last updated” date at the top will
-        change when we do. Continued use of Budgi after an update means you acknowledge the revised policy.
+        CSV files and backups you export are ordinary files once they leave Budgi. Wherever you save or
+        send them (Files, email, another app), keeping them safe is up to you.
       </p>
-      <h2>10. Contact</h2>
+      <h2>8. Your control: export and deletion</h2>
       <p>
-        Questions about this Privacy Policy:
+        You can export your data (CSV, or a full Budgi backup) from Settings › Data at any time. Settings ›
+        Data › Delete All Data (or Delete Account when signed in) removes your budget from the device and
+        your iCloud. See section 5 for how deletion works with a shared household. iCloud-synced data is
+        otherwise kept according to your Apple Account settings.
+      </p>
+      <p>
+        Deleting your data or your account does not cancel a Budgi Plus subscription. Manage or
+        cancel it in your Apple Account’s subscription settings.
+      </p>
+      <h2>9. Your privacy rights (including GDPR and CCPA)</h2>
+      <p>
+        Depending on where you live, you may have the right to access, correct, delete or receive a
+        copy of your personal data (portability), and to object to or restrict its processing. These
+        rights come from laws such as the EU and UK General Data Protection Regulation (GDPR) and the
+        California Consumer Privacy Act (CCPA).
+      </p>
+      <p>
+        Because we don’t collect or hold your data, you can use these rights directly in the app:
+      </p>
+      <ul>
+        <li><strong>Access and portability</strong>: Settings › Data › Export (CSV or full backup)</li>
+        <li><strong>Correction</strong>: edit any entry in the app</li>
+        <li><strong>Deletion</strong>: Settings › Data › Delete All Data or Delete Account</li>
+        <li><strong>Objection and restriction</strong>: turn off the optional features and services in sections 3 and 4</li>
+      </ul>
+      <p>
+        We don’t process your personal data on our own systems, so we rely on no legal basis for doing
+        so. Apple processes data for the services you choose to turn on, under its own terms. We will
+        never treat you differently for using your privacy rights. If you live in the EU or UK, you can
+        also complain to your local data protection authority. We’d appreciate the chance to help first:
+        <a href="mailto:site.copilot12@icloud.com">contact us</a>.
+      </p>
+      <h2>10. Children’s privacy</h2>
+      <p>
+        Budgi is not directed to children under 13, or under the minimum age for digital consent where
+        you live if that is higher. We do not knowingly collect personal information from children.
+      </p>
+      <h2>11. International users</h2>
+      <p>
+        Because Budgi relies on Apple platforms, your data may be processed wherever Apple operates
+        infrastructure, depending on your Apple Account region and device configuration.
+      </p>
+      <h2>12. Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time, and the “Last updated” date at the top
+        will change when we do. If a change materially affects how your information is handled, we will
+        also tell you in the app before it takes effect.
+      </p>
+      <h2>13. Contact</h2>
+      <p>
+        Cobalu (Jordan W.)<br />
         <a href="mailto:site.copilot12@icloud.com">site.copilot12@icloud.com</a>
       </p>
     </article>
